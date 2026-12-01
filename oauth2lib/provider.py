@@ -1,7 +1,7 @@
 import json
 import logging
 from requests import Response
-from cStringIO import StringIO
+from io import StringIO
 try:
     from werkzeug.exceptions import Unauthorized
 except ImportError:
